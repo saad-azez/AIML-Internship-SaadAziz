@@ -13,3 +13,11 @@ This repository holds my work for the 6-week AI/ML and Data Science Internship P
 | 3 | Deep learning |
 | 4 | LLMs and generative AI |
 | 5-6 | Final project |
+
+## Labs
+
+| Lab | Topic | Notebook |
+| --- | --- | --- |
+| 2 | Python, NumPy and Pandas | [Open](Week-1/Lab_02_Python_NumPy_Pandas.ipynb) |
+| 3 | Data cleaning and preprocessing | [Open](Week-1/Lab_03_Data_Cleaning.ipynb) |
+| 4 | Data visualization with Matplotlib and Seaborn | [Open](Week-1/Lab_04_Data_Visualization.ipynb) |
